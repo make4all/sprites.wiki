@@ -1,1 +1,1 @@
-Welcome to the sprites wiki!
+Welcome to the sprites wiki! Here, you will find information that will help you to contribute to the project, understand SPRITEs's internal working, and look at the data we log on your computer (note that this data does not leave your computer unless you choose to provide the log to us). Please visit the releases page if you would like to download SPRITEs, or the tutorial page if you would like to learn how to use SPRITEs.
