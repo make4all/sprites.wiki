@@ -10,7 +10,7 @@ The log will be a text file log.txt containing one log json object on each new l
 	type: <type>
 	time: <datetime timestamp>
 	log_id: <a sequential log id for each log items>
-	sprites_id: <id for the sprites session, None if not in sprites mode>
+	sprites_id: <id for the SPRITES session, None if not in SPRITES mode>
 	search_id: <id for the search session, None if not in search mode>
 	info: <information specific to each type of object>
 }
@@ -44,7 +44,7 @@ Then upon starting the add-on, it will retrieve the latest ids from the configur
 
 ### sprites_toggle
 
-This includes both on and off for sprites mode.
+This includes both on and off for SPRITES mode.
 
 Fields in info:
 
@@ -61,7 +61,7 @@ Example (shared fields like time, log_id, sprites_id, and search_id omitted here
 
 ### nav
 
-This includes regular sprites navigation using the number keys and the five keys on the left edge of the keyboard, as well as scrolling.
+This includes regular SPRITES navigation using the number keys and the five keys on the left edge of the keyboard, as well as scrolling.
 
 Fields in info:
 
@@ -91,7 +91,7 @@ Double press on left control to scroll:
 
 ### table_info
 
-This should be logged after sprites mode on and captures the number of rows and columns of the table.
+This should be logged after SPRITES mode on and captures the number of rows and columns of the table.
 
 Fields in info:
 
@@ -110,7 +110,7 @@ Example with a table with 3 rows and 4 columns:
 
 ### table_found
 
-This should be logged when the sprites add-on detects a table and NVDA announces “sprites mode available” when the user is browsing with standard NVDA.
+This should be logged when the SPRITES add-on detects a table and NVDA announces “sprites mode available” when the user is browsing with standard NVDA.
 
 Fields in info:
 
@@ -128,7 +128,7 @@ Example with a table with 3 rows and 4 columns:
 ```
 ### mapping
 
-This should be logged anytime the mapping of the table has changed (sprites mode on, after scroll or search, or jumping between different search results).
+This should be logged anytime the mapping of the table has changed (SPRITES mode on, after scroll or search, or jumping between different search results).
 
 Fields in info:
 
@@ -146,7 +146,7 @@ Example:
 ```
 ### search_toggle
 
-This includes both “on” and “off” for sprites search mode.
+This includes both “on” and “off” for SPRITES search mode.
 
 Fields in info:
 
@@ -218,7 +218,7 @@ Example with 3 search results at (1, 2), (1, 3), and (2, 4) and a search duratio
 ```
 ### error_exception
 
-This should be logged if any exception occurred when sprites mode is on.
+This should be logged if any exception occurred when SPRITES mode is on.
 
 Fields in info:
 
@@ -250,16 +250,16 @@ Example of pressing left control that isn’t mapped to any rows
 ```
 ### error_gesture
 
-This should be logged if users try to press keys that are not part of the sprites gesture and NVDA announces “gesture not available”.
+This should be logged if users try to press keys that are not part of the SPRITES gesture and NVDA announces “gesture not available”.
 
-Note: won’t include keys like right shift and right control to reduce noise in data.
+Note: this won’t include keys like right shift and right control to reduce noise in data.
 
 Fields in info:
 
 -   Key: the name of the key pressed
     
 
-Example of pressing “h” which is not mapped to any available sprites action
+Example of pressing “h” which is not mapped to any available SPRITES action
 ```
 {
 	"type": "error_gesture",
