@@ -1,4 +1,4 @@
-The SPRITEs add-on logs user's usage data on their local computer and they can submit their data logging file on a voluntary basis. By analyzing the log file, we can get information such as the type of tables users use SPRITEs on, the length of each session, as well as the frequency of user errors, etc. It is important to ensure that the data logging is still working as specified if any changes are made to the add-on. 
+The SPRITEs add-on logs user's usage data on their local computer and they can submit their data logging file on a voluntary basis for us to debug the add-on and analyze usage behavior for research purposes. By analyzing the log file, we can get information such as the type of tables users use SPRITEs on, the length of each session, as well as the frequency of user errors, etc. It is important to ensure that the data logging is still working as specified if any changes are made to the add-on. 
 
 # Log format
 
